@@ -1,6 +1,6 @@
 <!-- Animated Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=228B22&center=true&vCenter=true&width=720&lines=%3C%2F%3E+COMPUTER+ENGINEER+AND+SOFTWARE+DEVELOPER+%3C%2F%3E" alt="Computer Engineer and Software Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=0077B6&center=true&vCenter=true&width=720&lines=%3C%2F%3E+COMPUTER+ENGINEER+AND+SOFTWARE+DEVELOPER+%3C%2F%3E" alt="Computer Engineer and Software Developer" />
 </p>
 
 <!-- JS Code Block -->
