@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=140&section=header&text=JAYDA&fontSize=52&fontColor=ffffff&desc=Computer%20Engineer%20%26%20Software%20Developer&descAlignY=75&descSize=18" width="100%" alt="Jayda" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&pause=1000&color=0077B6&center=true&vCenter=true&width=435&lines=JAYDA" alt="JAYDA" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Computer%20Engineer-0d1117?style=for-the-badge&color=0077B6" />
-  <img src="https://img.shields.io/badge/Software%20Developer-0d1117?style=for-the-badge&color=1f2428&labelColor=0077B6" />
-  <img src="https://img.shields.io/badge/%C4%B0stanbul%2C%20T%C3%BCrkiye-0d1117?style=for-the-badge&color=1f2428" />
+  <img src="https://img.shields.io/badge/Computer%20Engineer-0077B6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Software%20Developer-1f2428?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%C4%B0stanbul%2C%20T%C3%BCrkiye-1f2428?style=for-the-badge" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ceyda-tosun-8b81a2336/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0077B6" />
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0077B6" />
   </a>
   <a href="https://github.com/ceydatigerr">
-    <img src="https://img.shields.io/badge/GitHub-Profile-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" />
+    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff" />
   </a>
   <a href="mailto:ceyda.tosun007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=0077B6" />
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=0077B6" />
   </a>
 </p>
 
