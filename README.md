@@ -24,7 +24,7 @@
 
 ## About Me
 
-I’m **Jayda**, a Computer Engineer and Software Developer focused on turning ideas into clean, reliable systems across backend services, mobile apps, and interactive games.
+I’m, a Computer Engineer and Software Developer focused on turning ideas into clean, reliable systems across backend services, mobile apps, and interactive games.
 
 ```js
 const jayda = {
