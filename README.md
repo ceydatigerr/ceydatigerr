@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&pause=1000&color=0077B6&center=true&vCenter=true&width=435&lines=JAYDA" alt="JAYDA" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&pause=1000&color=0077B6&center=true&vCenter=true&width=435&lines=JAYDA" alt="CEYDA" />
 </p>
 
 <p align="center">
